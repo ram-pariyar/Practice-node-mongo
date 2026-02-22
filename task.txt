@@ -1,0 +1,16 @@
+REST API - JSON
+
+GET /users - List all users (Return Html Rendering)
+
+GET /api/users - List all users  (return in json)
+
+GET /api/users/1 - Get the user with id 1
+
+POST /api/users - Create new user 
+
+PATCH /api/users/1 - Edit the user with id 1 
+
+DELET /api/users/1 - Delete the user with id 1 
+
+
+//dummy data maker - mockaroo.com
